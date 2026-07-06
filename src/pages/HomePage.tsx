@@ -112,7 +112,7 @@ const HomePage = () => {
                   />
                 </div>
                 <div className="absolute inset-0 bg-[linear-gradient(to_top,#000_0%,transparent_40%,transparent_65%,#000_100%)]" />
-                <div className="absolute inset-0 bg-[linear-gradient(to_right,#000_0%,transparent_55%)]" />
+                <div className="absolute inset-0 bg-[linear-gradient(to_right,#000_0%,transparent_55%,transparent_93%,#000_100%)]" />
               </div>
             </div>
           </div>
