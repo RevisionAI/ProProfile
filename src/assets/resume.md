@@ -57,28 +57,31 @@ His first major venture was Firetown Brand Activations, a marketing agency.  The
 
 
 
-It was during this period that he decided to pursue his MBA and discovered artificial intelligence.  His interest was sparked by the new transformer architecture that brought generative AI into the mainstream, even before the explosion of ChatGPT.  This curiosity led him to learn how to code in Python, reaching an advanced beginner level.  Initially, he built approximately 20 different AI-powered tools on no-code platforms like Bubble.  He then shifted to building applications using agentic frameworks such as AutoGen and CrewAI. 
+It was during this period that he decided to pursue his MBA and discovered artificial intelligence.  His interest was sparked by the new transformer architecture that brought generative AI into the mainstream, even before the explosion of ChatGPT.  This curiosity led him to learn how to code in Python.  Initially, he built approximately 20 different AI-powered tools on no-code platforms like Bubble, then moved through agentic frameworks (AutoGen, CrewAI) into today's production stack: LangGraph, CrewAI, Claude Code and the BMAD method, RAG with pgvector, LLM orchestration across Claude / GPT / Gemini / Azure OpenAI, MCP servers, and diffusion pipelines (Stable Diffusion + SAM).  Between May 2020 and July 2024 he operated as an independent AI practitioner and MBA candidate, building a portfolio of 50+ AI applications.
 
+His strength lies in AI architecture, strategy and shipping working systems through an AI-assisted engineering workflow (Claude Code, Cursor, Codex under his architectural direction) — he is an architect-who-ships rather than a traditional from-scratch software engineer, and he is open about that.  His passion for artificial intelligence grew from understanding how the technology works and its potential impact on society, driving him to master the politics, economics, and sociology behind it.
 
+Revision AI (Pty) Ltd — founded August 2024, the company under which all client work is conducted. Selected engagements (with honest status labels):
+- Luminous Afrique Creations — CreatorFlow: end-to-end marketing-automation platform (agentic AI content generation with Gemini and Veo; multi-channel publishing). Production build, active.
+- Sankofa Insurance Brokers — Enza: multi-agent government-tender automation with a rule-based compliance engine. Validated prototype.
+- Lanroc: AI-driven analysis of large municipal rates-payer datasets to surface revenue gaps. Production workflow, ongoing.
+- Metropolitan-municipality data-infrastructure proposal: contributing architect (153 informal settlements, ~60,000 households, 49 wards; evidence base for a R440M housing-grant reinstatement). Submitted April 2026.
+- AI Gurus LMS: owned full-stack learning platform delivering the executive AI-fluency curriculum.
+- Industrial Digital Twins (Pretoria): paid POC — RAG tool over 3D-scanned factory equipment documentation.
+- Alpha Plumbing: paid POC — RAG customer-service automation with WordPress integration.
+- Daicor: first-of-kind SA image-to-image interior décor app. Live pilot.
+- Marks M Strikers Academy: AI performance and injury-risk prediction POC, endorsed by founder Marks Maponyane (former Bafana Bafana striker).
 
-
-His strength lies in his ability to explain and understand the AI architecture rather than in his coding abilities.  His passion for artificial intelligence grew from understanding how the technology works and its potential impact on society, driving him to master the politics, economics, and sociology behind it.  He has followed many researchers, read numerous research papers, and is considered to have a deep understanding of artificial intelligence. 
-
-
-He has partnered with and implemented AI solutions for several companies, including Industrial Digital Twins, People Power based in Mauritius (a project that was abandoned due to a disagreement), and Alpha Plumbing in South Africa. 
-
-He founded the company Revision AI, under which all his client work has been conducted.  The company is still active and focuses on educating and empowering the community with the skills required for an AI-driven future.  He has done extensive work in the AI space, from research reviews and writing research papers to building numerous AI solutions for various use cases in Python and, later, the basics of JavaScript. 
-
-
+Research and thought leadership: the AI Readiness & Maturity Framework (eight dimensions, four maturity levels, 2026); the OptimAgent Framework (two-agent meta/task architecture for bounded business-system optimisation, 2026); strategic AI briefings on SA AI policy, post-labour economy scenarios, AI & cybersecurity, memetics in marketing, and AI Executive Orders & SA financial services.
 
 Skills and Certifications
-Languages: Python (Advanced Beginner), JavaScript (Basic) 
+Agentic frameworks: LangGraph, CrewAI, Claude Code, BMAD method
+LLM orchestration: Claude, GPT, Gemini, Azure OpenAI; RAG & vector search (pgvector); MCP servers
+Build stack: Python/FastAPI, TypeScript/React/Next.js, PostgreSQL/PostGIS, Firebase, Vercel — via an AI-assisted engineering workflow (Claude Code, Cursor, Codex); Bubble for rapid validation
+Workflow automation: Zapier, Make
+Certifications: IBM GenAI for Executives & Business Leaders; Certified ScrumMaster (2012) — while he has not extensively practiced Scrum in an IT environment, he retains an understanding of its principles and occasionally uses them in his projects.
 
-AI Frameworks: AutoGen, CrewAI 
-No-Code Platforms: Bubble 
-Project Management: Certified ScrumMaster (2012)  - While he has not extensively practiced Scrum in an IT environment, he retains an understanding of its principles and occasionally uses them in his projects. 
-
-Leadership: Certified Dare to Lead Practitioner 
+Leadership: Certified Dare to Lead Practitioner — Brené Brown method (2023) 
 Personal Interests and Achievements
 Edward has been a prolific athlete, participating in basketball, soccer, rugby, athletics, and table tennis at a provincial level.  He was also selected to represent South Africa in handball. 
 

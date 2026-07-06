@@ -94,6 +94,9 @@ function AppContent() {
               <Link to="/portfolio" className="text-sm font-medium hover:text-yellow-400 transition-colors">
                 Portfolio
               </Link>
+              <a href="/edward-h.pdf" download className="px-6 py-2 rounded-full border border-yellow-400/60 text-yellow-400 text-sm font-medium hover:bg-yellow-400/10 transition-colors">
+                Download CV
+              </a>
               <Link to="/contact" className="px-6 py-2 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 text-black font-medium hover:opacity-90 transition-opacity">
                 Let's Connect
               </Link>
@@ -127,7 +130,10 @@ function AppContent() {
               <Link to="/portfolio" className="block text-sm font-medium hover:text-yellow-400 transition-colors py-2">
                 Portfolio
               </Link>
-              <Link to="/contact" className="block w-full text-center px-6 py-3 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 text-black font-medium hover:opacity-90 transition-opacity mt-4">
+              <a href="/edward-h.pdf" download className="block w-full text-center px-6 py-3 rounded-full border border-yellow-400/60 text-yellow-400 font-medium hover:bg-yellow-400/10 transition-colors mt-4">
+                Download CV
+              </a>
+              <Link to="/contact" className="block w-full text-center px-6 py-3 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 text-black font-medium hover:opacity-90 transition-opacity mt-2">
                 Let's Connect
               </Link>
             </div>

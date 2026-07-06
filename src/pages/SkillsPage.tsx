@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { Code, Star, Award, BookOpen } from 'lucide-react';
+import { Code, Star, Award, BookOpen, Megaphone } from 'lucide-react';
 
 interface Skill {
   name: string;
-  level: number;
+  level: number; // drives the bar width only — proficiency tier, not a fake precision score
   experience: string;
-  proficiency: 'Beginner' | 'Intermediate' | 'Advanced' | 'Expert';
+  proficiency: 'Working' | 'Advanced' | 'Expert';
   projects: string[];
   description: string;
 }
@@ -17,124 +17,173 @@ interface SkillCategory {
   skills: Skill[];
 }
 
+const tierLevel = { Working: 45, Advanced: 70, Expert: 92 } as const;
+
 const SkillsPage = () => {
   const [activeSkill, setActiveSkill] = useState<string | null>(null);
 
   const skillCategories: SkillCategory[] = [
     {
-      category: "AI & Technical Skills",
+      category: "Generative AI Engineering",
       icon: <Code className="w-6 h-6" />,
-      description: "Programming languages and AI frameworks for building intelligent solutions",
+      description: "The current production stack behind Revision AI's client systems",
       skills: [
         {
-          name: "Python",
-          level: 30,
-          experience: "3+ years",
-          proficiency: "Beginner",
-          projects: ["50+ AI Applications", "AutoGen Frameworks", "CrewAI Solutions"],
-          description: "Beginner level Python for AI development, automation, and data analysis"
-        },
-        {
-          name: "Expert Vibe Coding",
-          level: 95,
-          experience: "4+ years",
-          proficiency: "Expert",
-          projects: ["AI Applications", "Creative Solutions", "Innovation Projects"],
-          description: "Expert-level creative coding and innovative solution development with cutting-edge AI technologies"
-        },
-        {
-          name: "AutoGen",
-          level: 85,
-          experience: "2+ years",
+          name: "Agentic Frameworks",
+          level: tierLevel.Advanced,
+          experience: "LangGraph · CrewAI · Claude Code · BMAD",
           proficiency: "Advanced",
-          projects: ["Multi-Agent Systems", "AI Workflows", "Client Solutions"],
-          description: "Microsoft's multi-agent framework for complex AI automation and workflows"
+          projects: ["Enza (Sankofa)", "CreatorFlow", "OptimAgent Framework"],
+          description: "Designing and shipping multi-agent systems — orchestration, tool use, and governance-by-architecture for regulated contexts"
         },
         {
-          name: "CrewAI",
-          level: 85,
-          experience: "2+ years",
+          name: "LLM Orchestration & RAG",
+          level: tierLevel.Advanced,
+          experience: "Claude · GPT · Gemini · Azure OpenAI",
           proficiency: "Advanced",
-          projects: ["Collaborative AI Systems", "Business Automation"],
-          description: "Advanced multi-agent AI framework for collaborative intelligent systems"
+          projects: ["Industrial Digital Twins", "Alpha Plumbing", "Enza"],
+          description: "Retrieval-augmented generation with pgvector, vector search, MCP servers, and multi-model orchestration"
+        },
+        {
+          name: "AI-Native Full-Stack Delivery",
+          level: tierLevel.Advanced,
+          experience: "Claude Code · Cursor · Codex",
+          proficiency: "Advanced",
+          projects: ["AI Gurus LMS", "CreatorFlow", "Daicor"],
+          description: "Python/FastAPI, TypeScript/React/Next.js and PostgreSQL, produced through an AI-assisted engineering workflow under his own architectural direction — with testing (Jest/Playwright) and CI/CD"
+        },
+        {
+          name: "Diffusion & Vision Pipelines",
+          level: tierLevel.Working,
+          experience: "Stable Diffusion · SAM · Gemini · Veo",
+          proficiency: "Working",
+          projects: ["Daicor", "CreatorFlow"],
+          description: "Image-to-image generation, segmentation-driven editing and AI video for consumer and marketing products"
+        },
+        {
+          name: "Workflow Automation & Integration",
+          level: tierLevel.Advanced,
+          experience: "Zapier · Make · APIs",
+          proficiency: "Advanced",
+          projects: ["Alpha Plumbing", "CreatorFlow publishing"],
+          description: "Connecting CRM, marketing and line-of-business tools; replacing fragmented manual workflows with connected ones"
         }
       ]
     },
     {
-      category: "Business & Strategy",
+      category: "AI Strategy & Delivery",
       icon: <BookOpen className="w-6 h-6" />,
-      description: "Strategic leadership and business transformation expertise",
+      description: "Executive-level AI strategy grounded in hands-on delivery",
       skills: [
         {
-          name: "AI Strategy",
-          level: 95,
+          name: "AI Strategy & Readiness",
+          level: tierLevel.Expert,
           experience: "4+ years",
           proficiency: "Expert",
-          projects: ["Revision AI", "Digital Transformation Consulting", "Research Papers"],
-          description: "Expert-level AI strategy development and implementation for business transformation"
+          projects: ["AI Readiness & Maturity Framework", "Client advisory"],
+          description: "Executive AI advisory and roadmapping; author of an eight-dimension AI-readiness framework with a four-level maturity scale"
         },
         {
           name: "Digital Transformation",
-          level: 90,
-          experience: "4+ years",
+          level: tierLevel.Expert,
+          experience: "MBA + 4 years practice",
           proficiency: "Expert",
-          projects: ["MBA Dissertation", "Client Consulting", "4IR Research"],
-          description: "Leading organizations through Fourth Industrial Revolution transformations"
+          projects: ["MBA dissertation (distinction)", "Client consulting"],
+          description: "MBA in Digital Transformation applied to real operating businesses — from strategy through to shipped systems"
         },
         {
-          name: "Marketing Leadership",
-          level: 95,
-          experience: "20+ years",
-          proficiency: "Expert",
-          projects: ["3 Shopping Centres", "Vodacom Sponsorships", "Brand Activations"],
-          description: "Two decades of marketing leadership across multiple industries and channels"
-        },
-        {
-          name: "Project Management",
-          level: 80,
-          experience: "15+ years",
+          name: "Executive AI-Fluency Training",
+          level: tierLevel.Advanced,
+          experience: "Curriculum author & deliverer",
           proficiency: "Advanced",
-          projects: ["ScrumMaster Certified", "Multiple Client Accounts", "Team Leadership"],
-          description: "Certified ScrumMaster with extensive project and team management experience"
+          projects: ["AI Gurus LMS", "Executive coaching"],
+          description: "LLMs, agents, ethics and deployment strategy for senior leaders — delivered through his own learning platform"
+        },
+        {
+          name: "Research & Analysis",
+          level: tierLevel.Expert,
+          experience: "Ongoing",
+          proficiency: "Expert",
+          projects: ["Strategic AI briefings", "OptimAgent Framework"],
+          description: "Strategic AI research spanning policy, economics and organisational impact — including briefings on SA AI policy and financial services"
         }
       ]
     },
     {
-      category: "Platforms & Certifications",
-      icon: <Award className="w-6 h-6" />,
-      description: "Tools, platforms, and professional certifications",
+      category: "Commercial & Marketing Leadership",
+      icon: <Megaphone className="w-6 h-6" />,
+      description: "Twenty years inside marketing-led, sales-driven businesses",
       skills: [
         {
-          name: "Bubble (No-Code)",
-          level: 85,
-          experience: "3+ years",
-          proficiency: "Advanced",
-          projects: ["20+ AI Tools", "Rapid Prototyping", "Client MVPs"],
-          description: "Advanced no-code development for rapid AI tool prototyping and deployment"
-        },
-        {
-          name: "Research & Analysis",
-          level: 95,
-          experience: "4+ years",
-          proficiency: "Expert",
-          projects: ["AI Research Papers", "Technology Reviews", "Market Analysis"],
-          description: "Deep research capabilities in AI trends, politics, economics, and societal impact"
-        },
-        {
-          name: "Leadership (Dare to Lead)",
-          level: 90,
-          experience: "Certified 2022",
-          proficiency: "Expert",
-          projects: ["Team Development", "Organizational Change", "Vulnerability-Based Leadership"],
-          description: "Brené Brown certified practitioner in courage-building and vulnerability-based leadership"
-        },
-        {
-          name: "Entrepreneurship",
-          level: 95,
+          name: "Marketing Leadership",
+          level: tierLevel.Expert,
           experience: "20+ years",
           proficiency: "Expert",
-          projects: ["Revision AI", "Firetown Brand Activations", "EBH Communications"],
-          description: "Serial entrepreneur with multiple successful ventures and business transformations"
+          projects: ["Firetown (MD)", "Vodacom & SA Rugby", "Shopping centres"],
+          description: "Managing-Director-level ownership of a full marketing function: brand, content, social, PR, events, budget and P&L"
+        },
+        {
+          name: "Sponsorship & Brand Activation",
+          level: tierLevel.Expert,
+          experience: "Vodacom · SA Rugby",
+          proficiency: "Expert",
+          projects: ["Vodacom Cup R1m prize", "Springbok & Currie Cup activation"],
+          description: "Multi-million-rand sponsorship programmes: budget ownership, national activation, stadium branding and experiential delivery"
+        },
+        {
+          name: "Executive Stakeholder Management",
+          level: tierLevel.Expert,
+          experience: "20+ years",
+          proficiency: "Expert",
+          projects: ["Vodacom account leadership", "Client advisory"],
+          description: "Trusted lead-account and boardroom-level relationships across corporate, agency and public-sector contexts"
+        },
+        {
+          name: "Project Management",
+          level: tierLevel.Advanced,
+          experience: "ScrumMaster (2012)",
+          proficiency: "Advanced",
+          projects: ["Multi-client delivery", "Campaign programmes"],
+          description: "Certified ScrumMaster with two decades of campaign, programme and delivery management"
+        }
+      ]
+    },
+    {
+      category: "Certifications & Leadership",
+      icon: <Award className="w-6 h-6" />,
+      description: "Formal credentials behind the practice",
+      skills: [
+        {
+          name: "MBA, Digital Transformation",
+          level: tierLevel.Expert,
+          experience: "University of Johannesburg · 2021–2023",
+          proficiency: "Expert",
+          projects: ["'A' aggregate with distinction"],
+          description: "Focused on the Fourth Industrial Revolution; dissertation earned distinction"
+        },
+        {
+          name: "IBM GenAI for Executives & Business Leaders",
+          level: tierLevel.Advanced,
+          experience: "Certified",
+          proficiency: "Advanced",
+          projects: ["Executive advisory"],
+          description: "Generative AI use-case formulation for executives and business leaders"
+        },
+        {
+          name: "Dare to Lead — Brené Brown method",
+          level: tierLevel.Advanced,
+          experience: "Certified 2023",
+          proficiency: "Advanced",
+          projects: ["Team development", "Executive coaching"],
+          description: "Certified practitioner in courage-building and vulnerability-based leadership"
+        },
+        {
+          name: "Certified ScrumMaster",
+          level: tierLevel.Advanced,
+          experience: "Certified 2012",
+          proficiency: "Advanced",
+          projects: ["Agile delivery"],
+          description: "Agile principles applied across client and product delivery"
         }
       ]
     }
@@ -144,8 +193,7 @@ const SkillsPage = () => {
     switch (proficiency) {
       case 'Expert': return 'text-yellow-400';
       case 'Advanced': return 'text-green-400';
-      case 'Intermediate': return 'text-blue-400';
-      default: return 'text-gray-400';
+      default: return 'text-blue-400';
     }
   };
 
@@ -159,39 +207,38 @@ const SkillsPage = () => {
               <h2 className="text-4xl md:text-5xl font-bold">Skills & Expertise</h2>
             </div>
             <p className="text-lg text-gray-400 max-w-3xl mx-auto">
-              Bridging the gap between traditional business and cutting-edge AI. My skillset combines 20+ years of marketing leadership with advanced AI development and digital transformation expertise.
+              A dual-track skillset: twenty years of commercial and marketing leadership, and four years designing and shipping production generative-AI systems.
             </p>
           </div>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {skillCategories.map((category, index) => (
               <div key={index} className="space-y-6 bg-gray-900 p-6 rounded-xl">
-                <div className="flex items-center gap-3 mb-6">
+                <div className="flex items-center gap-3 mb-2">
                   {category.icon}
                   <h3 className="text-2xl font-bold">{category.category}</h3>
                 </div>
                 <p className="text-gray-400 mb-6">{category.description}</p>
                 <div className="space-y-8">
                   {category.skills.map((skill, skillIndex) => (
-                    <div 
+                    <div
                       key={skillIndex}
                       className="relative"
                       onMouseEnter={() => setActiveSkill(skill.name)}
                       onMouseLeave={() => setActiveSkill(null)}
                     >
-                      <div className="flex justify-between mb-2">
+                      <div className="flex justify-between mb-2 gap-4">
                         <div className="space-y-1">
                           <span className="font-medium">{skill.name}</span>
-                          <div className="flex items-center gap-2">
-                            <span className="text-sm text-gray-400">{skill.experience}</span>
-                            <span className={`text-sm ${getProficiencyColor(skill.proficiency)}`}>
-                              {skill.proficiency}
-                            </span>
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <span className="text-sm font-mono text-gray-400">{skill.experience}</span>
                           </div>
                         </div>
-                        <span className="text-yellow-400">{skill.level}%</span>
+                        <span className={`text-sm font-mono uppercase tracking-wider self-start ${getProficiencyColor(skill.proficiency)}`}>
+                          {skill.proficiency}
+                        </span>
                       </div>
                       <div className="h-2 bg-gray-800 rounded-full overflow-hidden">
-                        <div 
+                        <div
                           className="h-full bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full transition-all duration-300"
                           style={{ width: `${skill.level}%` }}
                         />
@@ -200,10 +247,10 @@ const SkillsPage = () => {
                         <div className="absolute z-10 mt-2 p-4 bg-gray-800 rounded-lg shadow-xl w-full">
                           <p className="text-sm text-gray-300 mb-2">{skill.description}</p>
                           <div className="mt-2">
-                            <span className="text-xs text-yellow-400">Related Projects:</span>
+                            <span className="text-xs text-yellow-400">Where it shows up:</span>
                             <div className="flex flex-wrap gap-2 mt-1">
                               {skill.projects.map((project, i) => (
-                                <span 
+                                <span
                                   key={i}
                                   className="text-xs bg-gray-700 px-2 py-1 rounded"
                                 >

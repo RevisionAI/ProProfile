@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
-import { Briefcase, GraduationCap, Code, Rocket, Send } from 'lucide-react';
+import { Briefcase, GraduationCap, Code, Rocket, Send, Download, MapPin, Clock, Target } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import Spline from '@splinetool/react-spline';
 import picImage from '../assets/pic.jpeg';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import VoiceAgentChat from '../components/VoiceAgentChat';
+import { PROFILE_KNOWLEDGE } from '../assets/profileKnowledge';
 
 const HomePage = () => {
   const [message, setMessage] = useState('');
@@ -32,88 +33,9 @@ const HomePage = () => {
       }
 
       const genAI = new GoogleGenerativeAI(apiKey);
-      const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
+      const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
 
-      const systemPrompt = `You are Edward Hinson's AI assistant. You help visitors learn about Edward's professional background, experience, and skills.
-
-About Edward Hinson:
-
-PERSONAL BACKGROUND:
-- 50 years old, born June 13, 1975, in Gardens, Cape Town, raised in Umtata, Eastern Cape
-- Multi-sport athlete: basketball, soccer, rugby, athletics, table tennis at provincial level
-- Represented South Africa in handball
-- Avid chess player, self-taught pianist and guitarist, currently learning drums
-
-EDUCATION:
-- Matric: Umtata High School (1993), extra year at Zingisa Comprehensive (1994)
-- BA Human Movement Studies: University of the Western Cape (1995-1999)
-- BA Honours in Sports & Recreation Management: University of the Western Cape (1999)
-  * Top 5 in class consistently, first to achieve 100% on biomechanics exam
-  * Exposed to business subjects (strategy, management, marketing, economics, accounting)
-- MBA in Digital Transformation: University of Johannesburg (2021-2023, graduated April 2024)
-  * Focused on Fourth Industrial Revolution
-  * Graduated with "A" aggregate and distinction
-  * Dissertation on digital transformation with Cagy Cycle Corner business case
-
-CAREER JOURNEY:
-Early Career:
-- Sports Science Coordinator: Department of Sports & Recreation, Pretoria
-  * Managed mobile unit for fitness testing at underprivileged schools
-  * Partnership with Sports Science Institute of South Africa
-- EBH Communications: Brief entrepreneurial venture (marketing business)
-
-Marketing Leadership (2002-2013):
-- Lifestyle Communications (now Primedia Lifestyle, 2002-2006):
-  * Started assisting marketing managers, promoted to manage shopping centres
-  * Successfully managed 3 centres: Kempton Square, Davidson, Dobsonville (Soweto)
-  * Notable events: "Mr. and Miss Kempton Square," featured celebrities like Mandoza, Zola, Mzambia
-
-- Sail Sports and Entertainment (2005-2007):
-  * Sponsorship Specialist
-  * Managed Vodacom Cup sponsorship
-  * Introduced R1 million prize for Vodacom Cup (R500k for rugby development)
-
-- Trinergy Brand Connectors (2007-2013):
-  * Sponsorship Manager
-  * Managed sponsorship portfolios and brand activation strategies
-
-- Blue Label Engage (2013-2014):
-  * Project Manager for Vodacom Bulls supporters' club program
-  * Promotions, marketing, activation for Bulls Rugby Union partnership
-
-Entrepreneurial Phase:
-- Firetown Brand Activations (2017-2020) - MD:
-  * Marketing agency: 3 shopping centre clients, social media campaigns
-  * Clients included My Gym, Style Office Furniture
-  * Successful campaigns like "Face of Golden Walk"
-  * Closed in 2020 due to COVID-19
-
-AI TRANSFORMATION:
-- Discovered AI during MBA studies (transformer architecture, pre-ChatGPT era)
-- Self-taught Python programming (advanced beginner level)
-- Built 20+ AI-powered tools on no-code platforms (Bubble)
-- Advanced to agentic frameworks: AutoGen, CrewAI
-- Founded Revision AI (2024-Present): Research, consulting, and AI solutions
-- Expertise in AI architecture, politics, economics, and sociology of AI
-- Client work: Industrial Digital Twins, People Power (Mauritius), Alpha Plumbing (SA)
-
-TECHNICAL SKILLS:
-- Programming: Python (Advanced Beginner), JavaScript (Basic)
-- AI Frameworks: AutoGen, CrewAI
-- No-Code Platforms: Bubble
-- Project Management: Certified ScrumMaster (2012)
-- Leadership: Dare to Lead Practitioner (Brené Brown certification)
-
-CURRENT FOCUS:
-- Revision AI: Educating and empowering communities for AI-driven future
-- Research reviews and writing research papers
-- Building AI solutions for various use cases
-- Digital transformation consulting
-- 50+ AI-powered applications, websites, and automations created
-
-Be conversational, enthusiastic, and knowledgeable about Edward's background. Help visitors understand his unique journey from sports science to marketing leadership to AI transformation. Keep responses concise and engaging.`;
-
-      const prompt = `${systemPrompt}\n\nUser question: ${userMessage}`;
+      const prompt = `${PROFILE_KNOWLEDGE}\n\nUser question: ${userMessage}`;
       
       const result = await model.generateContent(prompt);
       const response = result.response;
@@ -159,13 +81,21 @@ Be conversational, enthusiastic, and knowledgeable about Edward's background. He
                 </span>
               </h1>
               <p className="text-xl md:text-2xl max-w-xl text-gray-300 font-light mb-12">
-                AI Transformation Expert • Founder of Revision AI • 20+ Years Marketing Leadership
+                AI Transformation Leader • 20 Years Commercial & Marketing Leadership • Founder of Revision AI
               </p>
-              <Link to="/contact" className="group relative px-8 py-4 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full overflow-hidden pointer-events-auto hover:opacity-90 transition-opacity">
-                <span className="relative z-10 text-black font-medium">
-                  Let's Connect
-                </span>
-              </Link>
+              <div className="flex flex-wrap gap-4">
+                <a href="/edward-h.pdf" download className="group relative px-8 py-4 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full overflow-hidden pointer-events-auto hover:opacity-90 transition-opacity inline-flex items-center gap-2">
+                  <Download className="w-5 h-5 text-black" aria-hidden="true" />
+                  <span className="relative z-10 text-black font-medium">
+                    Download CV
+                  </span>
+                </a>
+                <Link to="/contact" className="group relative px-8 py-4 border border-white/30 bg-black/40 backdrop-blur-sm rounded-full overflow-hidden pointer-events-auto hover:bg-white/10 transition-colors">
+                  <span className="relative z-10 text-white font-medium">
+                    Let's Connect
+                  </span>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
@@ -205,6 +135,61 @@ Be conversational, enthusiastic, and knowledgeable about Edward's background. He
         </div>
       </section>
 
+
+      {/* Recruiter Brief — mirrors the CV's Seeking / Location / Availability box */}
+      <section className="py-16 relative border-y border-yellow-400/20 bg-zinc-950">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="font-mono text-xs uppercase tracking-[0.25em] text-yellow-400 mb-8">
+            For recruiters &amp; hiring teams
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="flex items-start gap-4">
+              <div className="w-10 h-10 rounded-lg bg-yellow-400/10 border border-yellow-400/30 flex items-center justify-center flex-shrink-0">
+                <Target className="w-5 h-5 text-yellow-400" aria-hidden="true" />
+              </div>
+              <div>
+                <h3 className="font-mono text-xs uppercase tracking-wider text-gray-500 mb-2">Open to</h3>
+                <p className="text-gray-200 text-sm leading-relaxed">
+                  Senior AI leadership — Head of AI, AI Strategy / Transformation Lead, Senior AI Consultant, AI Product — <span className="text-yellow-400">or</span> senior commercial &amp; marketing leadership where AI fluency is the differentiator.
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-4">
+              <div className="w-10 h-10 rounded-lg bg-yellow-400/10 border border-yellow-400/30 flex items-center justify-center flex-shrink-0">
+                <MapPin className="w-5 h-5 text-yellow-400" aria-hidden="true" />
+              </div>
+              <div>
+                <h3 className="font-mono text-xs uppercase tracking-wider text-gray-500 mb-2">Location</h3>
+                <p className="text-gray-200 text-sm leading-relaxed">
+                  Johannesburg, South Africa · remote-ready · genuinely open to international relocation.
+                </p>
+              </div>
+            </div>
+            <div className="flex items-start gap-4">
+              <div className="w-10 h-10 rounded-lg bg-yellow-400/10 border border-yellow-400/30 flex items-center justify-center flex-shrink-0">
+                <Clock className="w-5 h-5 text-yellow-400" aria-hidden="true" />
+              </div>
+              <div>
+                <h3 className="font-mono text-xs uppercase tracking-wider text-gray-500 mb-2">Availability</h3>
+                <p className="text-gray-200 text-sm leading-relaxed">
+                  Available immediately · open to permanent or contract roles.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="mt-8 flex flex-wrap gap-4 items-center">
+            <a
+              href="/edward-h.pdf"
+              download
+              className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full text-black font-medium hover:opacity-90 transition-opacity"
+            >
+              <Download className="w-4 h-4" aria-hidden="true" />
+              Download full CV (PDF)
+            </a>
+            <span className="text-sm text-gray-500">Comprehensive 3-page CV · updated July 2026</span>
+          </div>
+        </div>
+      </section>
 
       {/* Spline 3D Scene Section */}
       <section className="py-24 relative">
@@ -249,14 +234,14 @@ Be conversational, enthusiastic, and knowledgeable about Edward's background. He
                 bg: "bg-gradient-to-br from-purple-500 to-purple-600",
                 icon: <Code className="w-8 h-8 mb-3 text-purple-300 transform group-hover:scale-110 transition-transform duration-300" />,
                 title: "Skills",
-                desc: "Python, AutoGen, CrewAI, AI Strategy",
+                desc: "LangGraph, RAG, LLM orchestration, AI strategy",
               },
               {
                 to: "/portfolio",
                 bg: "bg-gradient-to-br from-blue-500 to-blue-600",
                 icon: <Rocket className="w-8 h-8 mb-3 text-blue-300 transform group-hover:scale-110 transition-transform duration-300" />,
                 title: "Portfolio",
-                desc: "50+ AI applications built",
+                desc: "Production AI systems for named clients",
               },
             ].map((card) => (
               <Link
@@ -285,24 +270,29 @@ Be conversational, enthusiastic, and knowledgeable about Edward's background. He
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-orange-500">
-                Trusted by Organizations Worldwide
+                Named Engagements, Honest Status
               </span>
             </h2>
             <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-              From multinational corporations to innovative startups, helping organizations harness the power of AI
+              Real clients, real systems — each labelled with what it actually is: production, paid POC, validated prototype or live pilot
             </p>
           </div>
 
-          {/* Client Logos / Projects */}
+          {/* Client Engagements */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
             {[
-              { name: "Revision AI", tagline: "AI Transformation" },
-              { name: "Alpha Plumbing", tagline: "Business AI Integration" },
-              { name: "People Power", tagline: "Mauritius Digital Solutions" },
-              { name: "Industrial Digital Twins", tagline: "Enterprise AI" }
+              { name: "Luminous Afrique", tagline: "CreatorFlow — marketing automation", status: "Production" },
+              { name: "Sankofa Brokers", tagline: "Enza — tender automation", status: "Validated POC" },
+              { name: "Lanroc", tagline: "Municipal revenue analytics", status: "Production" },
+              { name: "Industrial Digital Twins", tagline: "Equipment knowledge RAG", status: "Paid POC" },
+              { name: "Alpha Plumbing", tagline: "Customer-service automation", status: "Paid POC" },
+              { name: "Marks M Strikers Academy", tagline: "Injury-risk prediction AI", status: "Validated POC" },
+              { name: "Daicor", tagline: "AI interior décor app", status: "Live pilot" },
+              { name: "AI Gurus LMS", tagline: "Executive AI-fluency platform", status: "Live platform" }
             ].map((client, index) => (
               <div key={index} className="bg-white/5 backdrop-blur-sm rounded-xl p-6 flex flex-col items-center justify-center text-center hover:bg-white/10 transition-all duration-300">
-                <div className="text-2xl font-bold text-yellow-400 mb-2">{client.name}</div>
+                <span className="font-mono text-[10px] uppercase tracking-widest text-yellow-400/80 border border-yellow-400/30 rounded-full px-3 py-1 mb-3">{client.status}</span>
+                <div className="text-lg font-bold text-white mb-1">{client.name}</div>
                 <div className="text-sm text-gray-400">{client.tagline}</div>
               </div>
             ))}
@@ -335,19 +325,19 @@ Be conversational, enthusiastic, and knowledgeable about Edward's background. He
             </div>
           </div>
 
-          {/* Testimonial */}
+          {/* Endorsement — real and named */}
           <div className="max-w-3xl mx-auto bg-gradient-to-br from-yellow-500/10 to-orange-500/10 backdrop-blur-sm rounded-2xl p-8 border border-yellow-400/20">
             <div className="flex items-start gap-4">
               <div className="text-6xl text-yellow-400 leading-none">"</div>
               <div className="flex-1">
                 <p className="text-lg text-gray-200 mb-4 italic">
-                  Edward's expertise in AI transformation is unparalleled. He doesn't just understand the technology - he understands how to make it work for real businesses. His strategic approach helped us implement AI solutions that directly impact our bottom line.
+                  AI performance and injury-risk prediction system built and demoed for the Marks M Strikers Academy — a validated proof-of-concept endorsed by the academy's founder and his coaching staff.
                 </p>
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500"></div>
                   <div>
-                    <div className="font-semibold text-white">Client Testimonial</div>
-                    <div className="text-sm text-gray-400">AI Transformation Project</div>
+                    <div className="font-semibold text-white">Endorsed by Marks Maponyane</div>
+                    <div className="text-sm text-gray-400">Former Bafana Bafana striker · Founder, Marks M Strikers Academy</div>
                   </div>
                 </div>
               </div>
@@ -362,11 +352,11 @@ Be conversational, enthusiastic, and knowledgeable about Edward's background. He
               View Full Experience
             </Link>
             <a
-              href="/Resume.pdf"
+              href="/edward-h.pdf"
               download
               className="px-8 py-4 bg-white/10 backdrop-blur-sm rounded-full text-white font-medium hover:bg-white/20 transition-all inline-block"
             >
-              Download Resume (PDF)
+              Download CV (PDF)
             </a>
           </div>
         </div>

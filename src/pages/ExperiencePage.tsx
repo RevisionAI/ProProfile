@@ -19,157 +19,166 @@ const ExperiencePage = () => {
   const experiences: Experience[] = [
     {
       title: "Founder",
-      company: "Revision AI",
-      period: "2024 - Present",
-      description: "Founded AI transformation consultancy focused on Fourth Industrial Revolution. Research, consulting, and building AI solutions for organizations navigating digital transformation.",
+      company: "Revision AI (Pty) Ltd",
+      period: "Aug 2024 - Present",
+      description: "Generative-AI and marketing-technology consultancy partnering with growing businesses to design, prototype and ship intelligent systems — from AI strategy and readiness through to multi-agent workflows, marketing automation and operational dashboards. Engagements span financial services, municipal data, creative industries and SME services.",
       details: {
         responsibilities: [
-          "AI strategy development and implementation",
-          "Research and analysis of emerging AI technologies",
-          "Client consultation on digital transformation",
-          "Building AI-powered applications and automations",
-          "Writing research papers and reports",
-          "Community education on AI readiness"
+          "AI strategy, readiness assessment and executive advisory",
+          "Architecting and shipping production generative-AI systems",
+          "Agentic workflow and multi-agent platform design",
+          "Executive AI-fluency training for senior leaders",
+          "Research and strategic AI briefings"
         ],
         achievements: [
-          "Built 50+ AI-powered applications, websites, and automations",
-          "Implemented AI solutions for Industrial Digital Twins",
-          "Partnered with Alpha Plumbing for AI transformation",
-          "Published research on AI business frameworks"
+          "CreatorFlow (Luminous Afrique Creations): end-to-end marketing-automation platform — agentic AI content generation (Gemini, Veo) with multi-channel publishing. Active production build",
+          "Enza (Sankofa Insurance Brokers): multi-agent government-tender automation with a rule-based compliance engine — validated prototype",
+          "Lanroc: AI-driven analysis of large municipal rates-payer datasets to surface revenue gaps — production workflow, ongoing",
+          "AI Gurus LMS: owned full-stack learning platform delivering the executive AI-fluency curriculum",
+          "Industrial Digital Twins & Alpha Plumbing: paid RAG-powered POCs (equipment knowledge tool; customer-service automation)",
+          "Daicor: first-of-kind SA image-to-image interior décor app — live consumer pilot",
+          "Marks M Strikers Academy: AI performance & injury-risk prediction POC endorsed by Marks Maponyane",
+          "Contributing architect on a metropolitan-municipality data-infrastructure proposal (153 informal settlements, ~60,000 households) supporting a R440M housing-grant reinstatement"
         ],
-        technologies: ["Python", "AutoGen", "CrewAI", "Bubble", "JavaScript", "AI Frameworks"]
+        technologies: ["LangGraph", "CrewAI", "Claude Code", "Claude / GPT / Gemini / Azure OpenAI", "RAG + pgvector", "MCP servers", "Python / FastAPI", "TypeScript / React / Next.js", "PostgreSQL", "Stable Diffusion + SAM"]
       }
     },
     {
-      title: "MD",
-      company: "Firetown Brand Activations",
-      period: "2017 - 2020",
-      description: "Founded and operated successful marketing agency specializing in shopping centre marketing and social media campaigns. Managed multiple high-profile client accounts.",
+      title: "Independent AI Practitioner · MBA Candidate",
+      company: "Self-directed",
+      period: "May 2020 - Jul 2024",
+      description: "Four-year deliberate transition from marketing leadership into AI practice: an MBA in Digital Transformation alongside hands-on AI engineering, moving from no-code prototyping to production agentic systems.",
       details: {
         responsibilities: [
-          "Strategic marketing planning and execution",
-          "Social media account management and campaigns",
-          "Brand activation and event management",
-          "Client relationship management",
-          "Team leadership and business development"
+          "MBA in Digital Transformation, University of Johannesburg (2021–2023)",
+          "Self-directed AI engineering practice",
+          "Strategic AI research and writing"
         ],
         achievements: [
-          "Successfully managed 3 shopping centre clients",
-          "Created viral 'Face of Golden Walk' campaign",
-          "Grew social media followers significantly for clients",
-          "Expanded services to include My Gym and Style Office Furniture"
+          "Completed the MBA with an 'A' aggregate and distinction; capstone: digital-transformation strategy for Cajee Cycle Corner",
+          "Built a portfolio of 50+ AI applications, transitioning from no-code (Bubble) to production AI engineering with agentic frameworks",
+          "Authored strategic AI briefings: SA AI policy alignment, post-labour economy scenarios, AI & cybersecurity, memetics in marketing, AI Executive Orders & SA financial services"
         ],
-        technologies: ["Social Media Platforms", "Digital Marketing Tools", "Event Management Systems"]
+        technologies: ["Python", "Bubble", "Agentic frameworks", "LLM orchestration"]
       }
     },
     {
-      title: "Sponsorship Specialist",
-      company: "Sail Sports and Entertainment",
-      period: "2005 - 2007",
-      description: "Started as part-time assistant, quickly promoted to Sponsorship Specialist, then Manager. Responsible for leveraging Vodacom's sponsorship of major rugby tournaments.",
+      title: "Managing Director",
+      company: "Firetown Platform Finders",
+      period: "Aug 2016 - Apr 2020",
+      description: "Owned and ran a marketing agency end-to-end: strategy, P&L, team and delivery for shopping-centre and SME clients.",
       details: {
         responsibilities: [
-          "Vodacom Cup tournament sponsorship management",
-          "Partnership development with SABC for prize structure",
-          "Strategic sponsorship activation and marketing",
-          "Rugby development program coordination",
-          "Stakeholder relationship management"
+          "Full ownership of the marketing operating model and P&L — brand, content, social, PR, design, sales pipeline, budget and vendors",
+          "Strategic direction with partners; long-term business planning",
+          "Team leadership: hiring, performance management, delivery oversight",
+          "End-to-end campaign delivery against KPIs and budget"
         ],
         achievements: [
-          "Introduced R1 million prize for Vodacom Cup winners",
-          "Allocated R500,000 for rugby development in winning provinces",
-          "Promoted from Assistant to Specialist to Manager in 2 years",
-          "Established innovative sponsorship concepts for rugby tournaments"
+          "Managed three shopping-centre clients: Stoneridge, Golden Walk and Park Meadows",
+          "Created the viral 'Face of Golden Walk' campaign and grew client social audiences significantly",
+          "Built a repeatable, scalable marketing and client-acquisition system",
+          "Expanded services to My Gym and Style Office Furniture"
         ],
-        technologies: ["Sports Marketing Platforms", "Partnership Management Systems", "Event Coordination Tools"]
-      }
-    },
-    {
-      title: "Marketing Manager",
-      company: "Lifestyle Communications (now Primedia Lifestyle)",
-      period: "2002 - 2006",
-      description: "Started as assistant to marketing managers, promoted to manage three shopping centres. Executed innovative marketing campaigns with limited resources, featuring major celebrities.",
-      details: {
-        responsibilities: [
-          "Marketing strategy development for shopping centres",
-          "Event planning and celebrity management",
-          "Budget optimization and resource allocation",
-          "Vendor management and partnership development",
-          "Campaign execution and performance tracking"
-        ],
-        achievements: [
-          "Successfully managed 3 centres: Kempton Square, Davidson, Dobsonville",
-          "Hosted 'Mr. and Miss Kempton Square' competitions",
-          "Featured celebrities including Mandoza, Zola, and Zambia",
-          "Significantly increased visitor numbers through innovative promotions"
-        ],
-        technologies: ["Event Management Systems", "Marketing Platforms", "Audio/Visual Equipment"]
+        technologies: ["Digital Marketing", "Social Media", "Brand Activation", "Event Management"]
       }
     },
     {
       title: "Project Manager",
       company: "Blue Label Engage",
       period: "2013 - 2014",
-      description: "Managed Vodacom Bulls supporters' club program within Blue Label Telecoms group. Focused on fan engagement, marketing activation, and revenue generation for Bulls Rugby Union.",
+      description: "Launched and ran the Vodacom Bulls supporters'-club programme within the Blue Label Telecoms group — fan engagement, marketing activation and revenue generation for the Blue Bulls Rugby Union.",
       details: {
         responsibilities: [
-          "Supporters' club program management",
+          "Supporters'-club programme management",
           "Marketing activation and fan engagement",
-          "Season ticket sales support",
-          "Partnership development between Blue Label and Bulls",
-          "Revenue generation strategy implementation"
+          "Season-ticket sales support",
+          "Partnership management between Blue Label and the Bulls"
         ],
         achievements: [
-          "Successfully launched Bulls supporters' club program",
-          "Increased fan engagement and season ticket sales",
-          "Generated additional revenue streams for Bulls Rugby Union",
-          "Strengthened Blue Label-Bulls partnership"
+          "Launched the Bulls supporters'-club programme",
+          "Drove season-ticket sales and fan engagement",
+          "Generated additional revenue streams for the Blue Bulls Rugby Union"
         ],
-        technologies: ["CRM Systems", "Ticketing Platforms", "Marketing Automation"]
+        technologies: ["CRM", "Ticketing Platforms", "Marketing Activation"]
       }
     },
     {
-      title: "Sponsorship Manager",
-      company: "Trinergy Brand Connectors",
-      period: "2007 - 2013",
-      description: "Managed sponsorship portfolios and brand activation strategies. Developed and executed comprehensive sponsorship programs for various clients and brands.",
+      title: "Sponsorship Manager — Vodacom & South African Rugby",
+      company: "Trinergy",
+      period: "2009 - 2013",
+      description: "Lead account responsibility for multi-million-rand Vodacom sponsorship and brand-activation programmes, and national-scale activation for South African Rugby.",
       details: {
         responsibilities: [
-          "Sponsorship portfolio management",
-          "Brand activation strategy development",
-          "Client relationship management",
-          "Strategic partnership negotiations",
-          "Campaign execution and performance tracking"
+          "Budget ownership, vendor management and on-the-ground execution",
+          "National-scale activation across Springbok test series and Currie Cup",
+          "Stadium branding, hospitality and experiential delivery — contracts and logistics through to post-event review",
+          "Day-to-day relationships with Vodacom marketing and sponsorship teams and delivery agencies"
         ],
         achievements: [
-          "Successfully managed multiple sponsorship portfolios",
-          "Developed innovative brand activation strategies",
-          "Enhanced client satisfaction through strategic solutions",
-          "Contributed to company's growth in sponsorship market"
+          "Delivered multi-million-rand sponsorship and activation programmes end-to-end",
+          "Ran national activation across South Africa's premier rugby properties",
+          "Maintained trusted lead-account status with Vodacom across the engagement"
         ],
-        technologies: ["Sponsorship Management Tools", "Brand Activation Platforms", "Client Management Systems"]
+        technologies: ["Sponsorship Management", "Brand Activation", "Event Delivery"]
+      }
+    },
+    {
+      title: "Sponsorship Specialist → Manager",
+      company: "Sail Sport & Entertainment",
+      period: "2007 - 2009",
+      description: "Managed Vodacom's rugby sponsorship portfolio; promoted from Specialist to Manager.",
+      details: {
+        responsibilities: [
+          "Vodacom Cup tournament sponsorship leverage",
+          "Vodacom Tri-Nations and Super Rugby sponsorship management",
+          "Free State Cheetahs account management on behalf of Vodacom",
+          "Leadership of the sponsorship-specialist team"
+        ],
+        achievements: [
+          "Introduced a R1 million prize for the Vodacom Cup (SABC partnership)",
+          "Allocated R500,000 to rugby development in winning provinces",
+          "Promoted from Specialist to Manager"
+        ],
+        technologies: ["Sports Marketing", "Partnership Development", "Sponsorship Activation"]
+      }
+    },
+    {
+      title: "Marketing Manager",
+      company: "Lifestyle Communications (now Primedia Lifestyle)",
+      period: "2003 - 2006",
+      description: "Managed marketing for three shopping centres — innovative, celebrity-led activations and community events delivered on lean budgets.",
+      details: {
+        responsibilities: [
+          "Marketing strategy for three shopping centres",
+          "Event planning and celebrity management",
+          "Budget optimisation and vendor management"
+        ],
+        achievements: [
+          "Managed Kempton Square, Davidson and Dobsonville centres",
+          "Hosted 'Mr. and Miss Kempton Square' competitions",
+          "Featured artists including Mandoza and Zola; grew visitor numbers through innovative promotions"
+        ],
+        technologies: ["Event Management", "Retail Marketing", "Community Engagement"]
       }
     },
     {
       title: "Sports Science Coordinator",
-      company: "Department of Sports and Recreation",
+      company: "Department of Sport & Recreation",
       period: "1999 - 2001",
-      description: "Coordinated sports science mobile unit providing fitness testing to historically underprivileged schools. Partnership with Sports Science Institute of South Africa.",
+      description: "Ran a mobile sports-science testing unit delivering fitness assessment to under-resourced schools, in partnership with the Sports Science Institute of South Africa.",
       details: {
         responsibilities: [
           "Mobile unit coordination and logistics",
-          "Fitness testing administration",
-          "Data analysis and report preparation",
-          "School liaison and relationship management",
-          "Training program customization and recommendations"
+          "Fitness testing administration and reporting",
+          "School and sports-club liaison"
         ],
         achievements: [
-          "Tested hundreds of students at underprivileged schools",
-          "Provided customized training recommendations",
-          "Extended program to sports clubs",
-          "Established strong partnership with Sports Science Institute"
+          "Tested hundreds of students at under-resourced schools",
+          "Extended the programme to sports clubs",
+          "Built a lasting partnership with the Sports Science Institute of South Africa"
         ],
-        technologies: ["Fitness Testing Equipment", "Data Analysis Software", "Mobile Unit Technology"]
+        technologies: ["Fitness Assessment", "Data Analysis", "Programme Coordination"]
       }
     }
   ];

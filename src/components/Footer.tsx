@@ -21,15 +21,19 @@ const Footer = () => {
               <Link to="/experience" className="block text-gray-400 hover:text-yellow-400 text-sm">Experience</Link>
               <Link to="/education" className="block text-gray-400 hover:text-yellow-400 text-sm">Education</Link>
               <Link to="/skills" className="block text-gray-400 hover:text-yellow-400 text-sm">Skills</Link>
+              <Link to="/portfolio" className="block text-gray-400 hover:text-yellow-400 text-sm">Portfolio</Link>
+              <Link to="/contact" className="block text-gray-400 hover:text-yellow-400 text-sm">Contact</Link>
+              <a href="/edward-h.pdf" download className="block text-yellow-400 hover:text-yellow-300 text-sm">Download CV (PDF)</a>
             </div>
           </div>
           <div>
             <h4 className="text-lg font-semibold mb-4">Connect</h4>
             <div className="space-y-2">
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-yellow-400 text-sm">LinkedIn</a>
+              <a href="https://www.linkedin.com/in/edward-hinson-mba-76076330/" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-yellow-400 text-sm">LinkedIn</a>
               <a href="https://github.com/Fiifi-Hinson" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-yellow-400 text-sm">GitHub</a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-yellow-400 text-sm">Twitter</a>
-              <a href="mailto:contact@example.com" className="block text-gray-400 hover:text-yellow-400 text-sm">Email</a>
+              <a href="https://twitter.com/edwardhins92114" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-yellow-400 text-sm">X (Twitter)</a>
+              <a href="mailto:edward@revisionai.co" className="block text-gray-400 hover:text-yellow-400 text-sm">edward@revisionai.co</a>
+              <a href="https://revisionai.co" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-yellow-400 text-sm">revisionai.co</a>
             </div>
           </div>
           <div>
@@ -41,7 +45,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400 text-sm">
-          <p>© 2025 Edward Hinson. All rights reserved.</p>
+          <p>© 2026 Edward Hinson. All rights reserved.</p>
         </div>
       </div>
     </footer>

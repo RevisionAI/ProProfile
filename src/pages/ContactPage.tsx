@@ -86,7 +86,7 @@ const ContactPage = () => {
     {
       icon: <Linkedin className="w-5 h-5" />,
       name: "LinkedIn",
-      url: "https://www.linkedin.com/in/edward-hinson-76076330/",
+      url: "https://www.linkedin.com/in/edward-hinson-mba-76076330/",
       color: "hover:text-blue-400"
     },
     {
@@ -183,6 +183,7 @@ const ContactPage = () => {
                     className="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-transparent"
                   >
                     <option value="">Select a subject</option>
+                    <option value="Job Opportunity / Recruitment">Job Opportunity / Recruitment</option>
                     <option value="AI Consultation">AI Consultation</option>
                     <option value="Digital Transformation">Digital Transformation</option>
                     <option value="Project Collaboration">Project Collaboration</option>
@@ -281,11 +282,18 @@ const ContactPage = () => {
               <div className="bg-gray-900 rounded-xl p-6">
                 <h3 className="text-lg font-semibold mb-3">Availability</h3>
                 <div className="space-y-2 text-sm text-gray-400">
-                  <p>• Available for AI consultation and strategy sessions</p>
-                  <p>• Open to speaking engagements and workshops</p>
-                  <p>• Accepting new client projects</p>
-                  <p>• Response time: Within 24 hours</p>
+                  <p>• Open to senior AI leadership and commercial / marketing leadership roles — permanent or contract</p>
+                  <p>• Johannesburg-based · remote-ready · open to international relocation</p>
+                  <p>• Available for AI consultation, speaking engagements and workshops</p>
+                  <p>• Response time: within 24 hours</p>
                 </div>
+                <a
+                  href="/edward-h.pdf"
+                  download
+                  className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full text-black text-sm font-medium hover:opacity-90 transition-opacity"
+                >
+                  Download full CV (PDF)
+                </a>
               </div>
             </div>
           </div>

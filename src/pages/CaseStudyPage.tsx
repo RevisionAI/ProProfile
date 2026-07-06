@@ -39,183 +39,164 @@ interface CaseStudy {
 const caseStudies: Record<string, CaseStudy> = {
   'revision-ai': {
     id: 'revision-ai',
-    title: 'Revision AI Platform',
-    client: 'Revision AI',
-    tagline: 'Building the Future of AI Transformation Consulting',
-    duration: '2024 - Present',
+    title: 'Revision AI Practice',
+    client: 'Revision AI (Pty) Ltd',
+    tagline: 'Strategy, Marketing and Build Under One Roof',
+    duration: 'Aug 2024 - Present',
     heroImage: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80',
     challenge: {
       title: 'The Challenge',
-      description: 'Organizations are struggling to navigate the Fourth Industrial Revolution. They need strategic guidance, practical AI implementation, and education to harness AI\'s transformative potential.',
+      description: 'Growing businesses know AI matters but struggle to move from curiosity to shipped, working systems. Most advice stops at strategy decks; most builders skip the business context.',
       painPoints: [
-        'Lack of AI strategy and transformation roadmaps',
-        'Difficulty bridging the gap between AI technology and business value',
-        'Limited access to hands-on AI expertise and implementation support',
-        'Need for ongoing research and education on emerging AI trends'
+        'AI strategy without a delivery path — or delivery without strategy',
+        'Fragmented, manual workflows that automation never quite reaches',
+        'Regulated contexts where probabilistic AI needs deterministic guardrails',
+        'Executive teams that need real AI fluency, not hype'
       ]
     },
     solution: {
-      title: 'The Solution',
-      description: 'Founded Revision AI as a comprehensive AI transformation consultancy that combines strategic planning, technical implementation, and continuous education.',
+      title: 'The Practice',
+      description: 'Revision AI pairs executive-level strategy with hands-on delivery: read the commercial reality of the business, find where AI creates genuine leverage, and architect and ship the systems that capture it.',
       approach: [
-        'Developed AI strategy frameworks tailored to client business models',
-        'Built custom AI applications using AutoGen and CrewAI for multi-agent systems',
-        'Created rapid prototyping solutions with Bubble for quick validation',
-        'Established research practice to stay ahead of AI trends and developments',
-        'Designed educational programs to upskill client teams'
+        'An eight-dimension AI-readiness framework diagnosing where to start and what to sequence',
+        'Agentic systems built on LangGraph, CrewAI and Claude Code — with governance-by-architecture for regulated contexts',
+        'RAG and vector-search knowledge systems (pgvector) for document-heavy operations',
+        'Full-stack delivery in Python/FastAPI and TypeScript/React/Next.js through an AI-native engineering workflow',
+        'Executive AI-fluency training delivered through the owned AI Gurus LMS platform'
       ]
     },
-    technologies: ['Python', 'AutoGen', 'CrewAI', 'Bubble', 'JavaScript', 'Google Gemini', 'Multi-Agent AI'],
+    technologies: ['LangGraph', 'CrewAI', 'Claude Code', 'Claude / GPT / Gemini / Azure OpenAI', 'RAG + pgvector', 'Python / FastAPI', 'TypeScript / React / Next.js', 'PostgreSQL'],
     results: {
-      title: 'The Impact',
+      title: 'The Record',
       metrics: [
         {
-          label: 'AI Applications Built',
+          label: 'Named Engagements',
+          value: '9',
+          description: 'Each with an honest status: production, paid POC, validated POC or live pilot'
+        },
+        {
+          label: 'AI Applications',
           value: '50+',
-          description: 'Custom AI solutions across industries'
+          description: 'Built across the 2020-2024 transition and the practice'
         },
         {
-          label: 'Client Industries',
-          value: '10+',
-          description: 'From manufacturing to professional services'
-        },
-        {
-          label: 'Implementation Speed',
-          value: '60% Faster',
-          description: 'Compared to traditional development approaches'
+          label: 'Sectors',
+          value: '4',
+          description: 'Financial services, public sector, creative industries, SME services'
         }
       ],
       outcomes: [
-        'Successfully transformed multiple businesses through AI integration',
-        'Published research papers on AI business frameworks',
-        'Built reputation as trusted AI transformation partner',
-        'Created reusable AI patterns and frameworks for rapid deployment'
+        'CreatorFlow (Luminous Afrique Creations): production marketing-automation build, active',
+        'Enza (Sankofa Insurance Brokers): validated multi-agent tender-automation prototype',
+        'Lanroc: production municipal revenue-analytics workflow, ongoing',
+        'Two paid RAG POCs delivered (Industrial Digital Twins, Alpha Plumbing)',
+        'Authored the AI Readiness & Maturity Framework and OptimAgent Framework'
       ]
-    },
-    testimonial: {
-      quote: 'Edward\'s approach to AI transformation is both strategic and practical. He doesn\'t just talk about AI - he builds solutions that work.',
-      author: 'Innovation Leader',
-      role: 'Technology Client'
     }
   },
   'alpha-plumbing': {
     id: 'alpha-plumbing',
-    title: 'Alpha Plumbing AI Transformation',
+    title: 'Customer-Service Automation',
     client: 'Alpha Plumbing',
-    tagline: 'Digitizing Operations for South Africa\'s Leading Plumbing Service',
-    duration: '2024',
+    tagline: 'A Paid RAG POC That Took the Repetition Out of Front-Line Communication',
+    duration: '2024 · Paid POC, delivered',
     heroImage: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80',
     challenge: {
       title: 'The Challenge',
-      description: 'Alpha Plumbing needed to modernize their operations, improve customer service, and optimize scheduling and dispatch processes in a competitive market.',
+      description: 'A busy plumbing services business was losing hours every week to repetitive customer questions — service coverage, pricing structure, process — answered one at a time by people who had better things to do.',
       painPoints: [
-        'Manual scheduling leading to inefficiencies and conflicts',
-        'Limited visibility into technician availability and location',
-        'Slow response times to customer inquiries',
-        'Difficulty tracking job completion and customer satisfaction',
-        'Paper-based processes creating data silos'
+        'The same routine questions consuming front-line staff time daily',
+        'Answers living in people\'s heads rather than a queryable knowledge base',
+        'A WordPress site that informed but couldn\'t converse',
+        'No after-hours channel for customer queries'
       ]
     },
     solution: {
       title: 'The Solution',
-      description: 'Implemented end-to-end digital transformation with AI-powered scheduling, customer service automation, and real-time operational visibility.',
+      description: 'A paid proof-of-concept: a RAG-powered customer-service automation grounded in the company\'s own knowledge, integrated directly into their live WordPress site.',
       approach: [
-        'Deployed AI chatbot for 24/7 customer inquiry handling',
-        'Built intelligent scheduling system optimizing technician routes',
-        'Created real-time dashboard for operations management',
-        'Integrated automated follow-up and satisfaction tracking',
-        'Established data analytics for business intelligence'
+        'Built a vector-database knowledge base from the company\'s service and process documentation',
+        'Deployed a retrieval-augmented chatbot that answers from that knowledge — not from imagination',
+        'Integrated the automation into the existing WordPress site',
+        'Reused the retrieval pattern proven earlier on the Industrial Digital Twins engagement'
       ]
     },
-    technologies: ['Python', 'Business Process AI', 'Customer Service Automation', 'Bubble', 'API Integration'],
+    technologies: ['RAG', 'Vector Database', 'WordPress Integration', 'LLM Orchestration'],
     results: {
-      title: 'The Impact',
+      title: 'The Outcome',
       metrics: [
         {
-          label: 'Response Time',
-          value: '75% Faster',
-          description: 'Average customer inquiry response'
+          label: 'Engagement Type',
+          value: 'Paid POC',
+          description: 'Scoped, delivered and paid for'
         },
         {
-          label: 'Scheduling Efficiency',
-          value: '40% Increase',
-          description: 'More jobs completed per day'
+          label: 'Pattern',
+          value: 'RAG',
+          description: 'Retrieval-augmented generation over a vector knowledge base'
         },
         {
-          label: 'Customer Satisfaction',
-          value: '85% → 95%',
-          description: 'Significant improvement in ratings'
+          label: 'Integration',
+          value: 'Live Site',
+          description: 'Deployed into the client\'s production WordPress site'
         }
       ],
       outcomes: [
-        'Automated 70% of routine customer service inquiries',
-        'Reduced scheduling conflicts by 85%',
-        'Improved technician utilization and reduced travel time',
-        'Established data-driven decision making culture',
-        'Created competitive advantage in local market'
+        'Eliminated repetitive front-line communication load',
+        'Gave customers an always-available answer channel grounded in real company knowledge',
+        'Proved the RAG pattern as a reusable Revision AI delivery asset'
       ]
-    },
-    testimonial: {
-      quote: 'The AI transformation Edward led has completely changed how we operate. We\'re serving more customers better than ever before.',
-      author: 'Operations Manager',
-      role: 'Alpha Plumbing'
     }
   },
   'industrial-digital-twins': {
     id: 'industrial-digital-twins',
-    title: 'Industrial Digital Twins AI Solution',
-    client: 'Industrial Manufacturing Client',
-    tagline: 'Predictive Maintenance Through Digital Twin Technology',
-    duration: '2024',
-    heroImage: 'https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&q=80',
+    title: 'Equipment Knowledge RAG Tool',
+    client: 'Industrial Digital Twins (Pretoria)',
+    tagline: 'Making 3D-Scanned Factory Equipment Answer Questions',
+    duration: '2024 · Paid POC, delivered',
+    heroImage: 'https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&q=80',
     challenge: {
       title: 'The Challenge',
-      description: 'Manufacturing facility faced unpredictable equipment failures, costly downtime, and inability to optimize maintenance schedules.',
+      description: 'A digital-twin company 3D-scans factory equipment — but the specs, maintenance documents and standards behind that equipment lived in scattered documents that took real time to search.',
       painPoints: [
-        'Reactive maintenance leading to unexpected breakdowns',
-        'Inability to predict equipment lifecycle and replacement needs',
-        'Limited visibility into equipment health and performance',
-        'High maintenance costs due to over-servicing or emergency repairs',
-        'Difficulty optimizing production schedules around maintenance'
+        'Technical documentation scattered across formats and locations',
+        'Slow manual lookup of specs and standards during real work',
+        'Rich 3D-scan assets disconnected from the documents that describe them'
       ]
     },
     solution: {
       title: 'The Solution',
-      description: 'Implemented AI-powered digital twin technology creating virtual replicas of physical equipment for predictive analytics and optimization.',
+      description: 'A paid proof-of-concept: a RAG-powered internal tool that surfaces specs, maintenance documentation and standards across the company\'s 3D-scanned factory equipment on demand.',
       approach: [
-        'Deployed IoT sensors across critical manufacturing equipment',
-        'Built digital twin models mirroring physical asset behavior',
-        'Implemented machine learning for predictive failure analysis',
-        'Created real-time monitoring dashboards with alerts',
-        'Established maintenance scheduling optimization algorithms'
+        'Indexed equipment specs, maintenance documents and standards into a vector knowledge base',
+        'Built a retrieval-augmented query tool over that base for internal use',
+        'Validated the retrieval pattern that was later reused for Alpha Plumbing\'s customer-service automation'
       ]
     },
-    technologies: ['Python', 'AI Frameworks', 'Digital Twin Technology', 'IoT Integration', 'Machine Learning'],
+    technologies: ['RAG', 'Vector Search', 'Python', 'Document Intelligence'],
     results: {
-      title: 'The Impact',
+      title: 'The Outcome',
       metrics: [
         {
-          label: 'Downtime Reduction',
-          value: '45%',
-          description: 'Fewer unexpected equipment failures'
+          label: 'Engagement Type',
+          value: 'Paid POC',
+          description: 'Scoped, delivered and paid for'
         },
         {
-          label: 'Maintenance Cost Savings',
-          value: '30%',
-          description: 'Through optimized scheduling'
+          label: 'Pattern',
+          value: 'RAG',
+          description: 'Retrieval over technical documentation'
         },
         {
-          label: 'Prediction Accuracy',
-          value: '92%',
-          description: 'For equipment failure forecasting'
+          label: 'Reuse',
+          value: '1:2',
+          description: 'The same pattern powered the Alpha Plumbing engagement'
         }
       ],
       outcomes: [
-        'Transitioned from reactive to predictive maintenance model',
-        'Significantly extended equipment lifespan',
-        'Improved production planning with maintenance visibility',
-        'Reduced emergency repair costs by 65%',
-        'Established foundation for continuous optimization'
+        'Turned scattered technical documentation into an on-demand answer system',
+        'Demonstrated retrieval-augmented AI on real industrial documentation',
+        'Established a reusable retrieval pattern for document-heavy operations'
       ]
     }
   }

@@ -7,7 +7,7 @@ const EducationPage = () => {
       degree: "Master of Business Administration (MBA) in Digital Transformation",
       school: "University of Johannesburg Business School",
       period: "2021 - 2023 (Graduated April 2024)",
-      description: "Specialized in Fourth Industrial Revolution and digital transformation strategies. Dissertation focused on digital transformation with business case study of Cagy Cycle Corner, Boksburg.",
+      description: "Specialized in Fourth Industrial Revolution and digital transformation strategies. Dissertation focused on digital transformation with a business case study of Cajee Cycle Corner, a multi-store retail brand.",
       achievements: [
         "Graduated with 'A' aggregate and distinction",
         "Received distinctions in most subjects",
@@ -84,6 +84,36 @@ const EducationPage = () => {
                 </ul>
               </div>
             ))}
+          </div>
+
+          {/* Certifications */}
+          <div className="mt-20">
+            <h3 className="text-3xl font-bold mb-8 text-center">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-orange-500">
+                Professional Certifications
+              </span>
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {[
+                {
+                  name: "IBM GenAI for Executives & Business Leaders",
+                  detail: "Generative AI use-case formulation for executive decision-makers"
+                },
+                {
+                  name: "Dare to Lead Certified — Brené Brown method",
+                  detail: "Courage-building and vulnerability-based leadership · 2023"
+                },
+                {
+                  name: "Certified ScrumMaster",
+                  detail: "Agile delivery principles · 2012"
+                }
+              ].map((cert, index) => (
+                <div key={index} className="bg-gray-900 rounded-xl p-6 border border-yellow-400/10 hover:border-yellow-400/30 transition-colors">
+                  <h4 className="font-semibold text-white mb-2">{cert.name}</h4>
+                  <p className="text-sm text-gray-400">{cert.detail}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>
