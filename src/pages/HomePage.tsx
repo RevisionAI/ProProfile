@@ -111,8 +111,8 @@ const HomePage = () => {
                     className="w-full h-full object-cover object-center"
                   />
                 </div>
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black" />
-                <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-[linear-gradient(to_top,#000_0%,transparent_40%,transparent_65%,#000_100%)]" />
+                <div className="absolute inset-0 bg-[linear-gradient(to_right,#000_0%,transparent_55%)]" />
               </div>
             </div>
           </div>
