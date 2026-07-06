@@ -3,9 +3,7 @@ import { Briefcase, GraduationCap, Code, Rocket, Send, Download, MapPin, Clock, 
 import { Link } from 'react-router-dom';
 import Spline from '@splinetool/react-spline';
 import picImage from '../assets/pic.jpeg';
-import { GoogleGenerativeAI } from '@google/generative-ai';
 import VoiceAgentChat from '../components/VoiceAgentChat';
-import { PROFILE_KNOWLEDGE } from '../assets/profileKnowledge';
 
 const HomePage = () => {
   const [message, setMessage] = useState('');
@@ -27,19 +25,19 @@ const HomePage = () => {
     setIsLoading(true);
 
     try {
-      const apiKey = import.meta.env.VITE_GOOGLE_API_KEY;
-      if (!apiKey) {
-        throw new Error('Google API key not configured');
+      const response = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: userMessage }),
+      });
+      if (!response.ok) {
+        throw new Error(`Chat API error: ${response.status}`);
       }
-
-      const genAI = new GoogleGenerativeAI(apiKey);
-      const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
-
-      const prompt = `${PROFILE_KNOWLEDGE}\n\nUser question: ${userMessage}`;
-      
-      const result = await model.generateContent(prompt);
-      const response = result.response;
-      const botMessage = response.text();
+      const data = await response.json();
+      const botMessage = data.reply;
+      if (!botMessage) {
+        throw new Error('Empty reply from chat API');
+      }
 
       setChatHistory((prev) => [
         ...prev,

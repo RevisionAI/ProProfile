@@ -1,7 +1,19 @@
 import { GoogleGenAI, Modality } from '@google/genai';
 import { PROFILE_KNOWLEDGE } from '../assets/profileKnowledge';
 
-const getApiKey = () => import.meta.env.VITE_GOOGLE_API_KEY;
+// The real API key lives server-side; the browser only ever receives a
+// single-use, short-lived ephemeral token minted by /api/live-token.
+async function getEphemeralToken(): Promise<string> {
+  const response = await fetch('/api/live-token', { method: 'POST' });
+  if (!response.ok) {
+    throw new Error('Failed to obtain a voice session token from the server.');
+  }
+  const data = await response.json();
+  if (!data.token) {
+    throw new Error('Voice session token missing from server response.');
+  }
+  return data.token;
+}
 
 interface LiveSession {
   session: unknown;
@@ -23,10 +35,7 @@ export async function startLiveAgent({
   onAudioLevel?: (level: number) => void;
 }): Promise<LiveSession> {
   
-  const apiKey = getApiKey();
-  if (!apiKey) {
-    throw new Error('Google API key is not configured. Please add VITE_GOOGLE_API_KEY to your environment variables.');
-  }
+  const apiKey = await getEphemeralToken();
 
   const audioProcessor: AudioProcessor = {
     processor: null,
@@ -43,7 +52,7 @@ export async function startLiveAgent({
   let currentAudioSource: AudioBufferSourceNode | null = null;
   let isConnected = false;
 
-  const ai = new GoogleGenAI({ apiKey });
+  const ai = new GoogleGenAI({ apiKey, httpOptions: { apiVersion: 'v1alpha' } });
   const model = 'gemini-2.5-flash-native-audio-preview-12-2025';
   
   const config = {
