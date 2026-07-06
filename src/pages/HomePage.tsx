@@ -65,7 +65,7 @@ const HomePage = () => {
       {/* Hero Section */}
       <section className="relative min-h-screen w-full flex items-center pt-24">
         <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,165,0,0.1),transparent_50%)] animate-pulse" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_22%_45%,rgba(255,165,0,0.08),transparent_45%)]" />
         </div>
         
         {/* Left Aligned Text Overlay */}
